@@ -2,15 +2,15 @@
   "schema_version": 3,
   "pipeline_version": 4,
   "source_file": "subject.jsonlines",
-  "as_of_date": "2026-12-15",
-  "comparison_archive": "dump-2026-12-08.210335Z.zip",
-  "generated_at": "2026-12-16T11:53:30.041195+00:00",
+  "as_of_date": "2026-12-22",
+  "comparison_archive": "dump-2026-12-15.210342Z.zip",
+  "generated_at": "2026-12-23T06:25:23.152465+00:00",
   "counts": {
-    "input_lines": 722714,
+    "input_lines": 724319,
     "invalid_json": 0,
     "non_object_json": 0,
-    "unsupported_type": 559720,
-    "supported_type": 162994,
+    "unsupported_type": 560957,
+    "supported_type": 163362,
     "invalid_id": 0,
     "missing_name": 0,
     "invalid_date": 0,
@@ -20,13 +20,13 @@
     "invalid_favorite": 0,
     "invalid_nsfw": 0,
     "duplicate_id": 0,
-    "normalized": 162994,
-    "no_ratings": 82906,
-    "unranked": 58547,
-    "ranked_unknown_date": 255,
+    "normalized": 163362,
+    "no_ratings": 83065,
+    "unranked": 58718,
+    "ranked_unknown_date": 258,
     "ranked_upcoming": 3,
-    "ranked_nsfw": 5779,
-    "ranked_without_meta_tags": 159
+    "ranked_nsfw": 5799,
+    "ranked_without_meta_tags": 157
   },
   "warnings": {
     "score_distribution_mismatch": 0,
@@ -34,36 +34,36 @@
   },
   "score_model": {
     "anime": {
-      "prior_mean": 6.325862,
-      "within_variance": 1.468877,
-      "between_variance": 0.9307,
-      "equivalent_prior_votes": 1.578,
-      "weighting_evidence_min": 7.819003,
-      "weighting_evidence_max": 137.86315,
-      "weighted_score_unique": 8195,
-      "subjects": 10475
+      "prior_mean": 6.326384,
+      "within_variance": 1.469933,
+      "between_variance": 0.930075,
+      "equivalent_prior_votes": 1.58,
+      "weighting_evidence_min": 7.820196,
+      "weighting_evidence_max": 137.879098,
+      "weighted_score_unique": 8270,
+      "subjects": 10480
     },
     "game": {
-      "prior_mean": 6.541153,
-      "within_variance": 1.563873,
-      "between_variance": 0.860135,
+      "prior_mean": 6.538796,
+      "within_variance": 1.565828,
+      "between_variance": 0.861321,
       "equivalent_prior_votes": 1.818,
-      "weighting_evidence_min": 9.361746,
-      "weighting_evidence_max": 120.487328,
-      "weighted_score_unique": 5567,
-      "subjects": 11066
+      "weighting_evidence_min": 9.360734,
+      "weighting_evidence_max": 120.521086,
+      "weighted_score_unique": 5530,
+      "subjects": 11099
     }
   },
   "rank_movement": {
-    "up": 5388,
-    "down": 14403,
-    "same": 1716,
-    "new": 34,
+    "up": 4588,
+    "down": 15619,
+    "same": 1323,
+    "new": 49,
     "baseline": 0
   },
   "output": {
-    "anime_records": 10475,
-    "game_records": 11066,
-    "total_records": 21541
+    "anime_records": 10480,
+    "game_records": 11099,
+    "total_records": 21579
   }
 }

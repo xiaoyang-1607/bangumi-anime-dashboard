@@ -1,14 +1,14 @@
 {
-  "archive_asset_id": 887137252,
-  "archive_name": "dump-2026-12-15.210342Z.zip",
-  "archive_url": "https://github.com/bangumi/Archive/releases/download/archive/dump-2026-12-15.210342Z.zip",
-  "archive_created_at": "2026-12-15T21:03:43Z",
-  "archive_updated_at": "2026-12-15T21:04:15Z",
-  "comparison_archive": "dump-2026-12-08.210335Z.zip",
+  "archive_asset_id": 923929771,
+  "archive_name": "dump-2026-12-22.210341Z.zip",
+  "archive_url": "https://github.com/bangumi/Archive/releases/download/archive/dump-2026-12-22.210341Z.zip",
+  "archive_created_at": "2026-12-22T21:03:42Z",
+  "archive_updated_at": "2026-12-22T21:04:10Z",
+  "comparison_archive": "dump-2026-12-15.210342Z.zip",
   "pipeline_version": 4,
-  "generated_at": "2026-12-16T11:53:36.931534+00:00",
-  "anime_records": 10475,
-  "game_records": 11066,
+  "generated_at": "2026-12-23T06:25:30.081910+00:00",
+  "anime_records": 10480,
+  "game_records": 11099,
   "app_data_files": [
     "anime_cleaned.parquet",
     "game_cleaned.parquet"
